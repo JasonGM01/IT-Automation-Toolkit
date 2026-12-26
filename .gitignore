@@ -1,0 +1,22 @@
+
+# Generated diagnostic reports
+logs/
+NetworkReport_*.txt
+*.log
+
+# Editor configuration
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+
+# Environment configuration
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
